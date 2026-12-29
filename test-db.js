@@ -10,7 +10,7 @@ async function testConnection() {
       host: 'mysql-9bedf75-mysqlmobygamesdb.k.aivencloud.com',
       port: 26245,
       user: 'avnadmin',
-      password: 'AVNS_4eZWwoVd-DwQKrzO6-3',
+      password: process.env.DB_PASSWORD,
       database: 'defaultdb',
       ssl: {
         ca: ca,
